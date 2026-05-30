@@ -1,0 +1,11 @@
+# Credentials — NEVER commit these
+.env
+
+# Build output
+target/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<StackPane xmlns:fx="http://javafx.com/fxml"
+           fx:controller="com.app.controller.LoginController"
+           styleClass="login-root"
+           prefWidth="860" prefHeight="580">
+
+    <!-- Split layout: left branding panel, right form -->
+    <HBox>
+
+        <!-- Left branding -->
+        <VBox styleClass="login-brand" alignment="CENTER" prefWidth="380">
+            <Label styleClass="brand-title" text="TaskDone" />
+            <Label styleClass="brand-sub"   text="A to do task&#10;Manager." />
+        </VBox>
+
+        <!-- Right form -->
+        <VBox styleClass="login-form-panel" alignment="CENTER" HBox.hgrow="ALWAYS">
+
+            <VBox styleClass="login-card" alignment="CENTER_LEFT" spacing="0">
+
+                <Label styleClass="form-heading" text="Welcome back" />
+                <Label styleClass="form-sub"     text="Sign in to your account" />
+
+                <Label styleClass="field-label"  text="Email" />
+                <TextField fx:id="emailField"
+                           styleClass="field-input"
+                           promptText="you@example.com" />
+
+                <Label styleClass="field-label"  text="Password" />
+                <PasswordField fx:id="passwordField"
+                               styleClass="field-input"
+                               promptText="••••••••" />
+
+                <Label fx:id="errorLabel" styleClass="error-label" text="" />
+
+                <Button fx:id="loginBtn"
+                        styleClass="btn-primary"
+                        text="Sign In"
+                        maxWidth="Infinity"
+                        onAction="#handleLogin" />
+
+            </VBox>
+        </VBox>
+    </HBox>
+</StackPane>

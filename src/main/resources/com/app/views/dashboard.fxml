@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+
+<BorderPane xmlns:fx="http://javafx.com/fxml"
+            fx:controller="com.app.controller.DashboardController"
+            styleClass="dash-root"
+            prefWidth="860" prefHeight="580">
+
+    <!-- ── Top Bar ── -->
+    <top>
+        <HBox styleClass="top-bar" alignment="CENTER_LEFT" spacing="12">
+            <Label styleClass="top-title" text="TaskFlow" />
+            <Region HBox.hgrow="ALWAYS" />
+            <Label fx:id="taskCountLabel" styleClass="count-badge" text="0 task(s)" />
+            <Button styleClass="btn-logout" text="Sign Out" onAction="#handleLogout" />
+        </HBox>
+    </top>
+
+    <!-- ── Center: task list ── -->
+    <center>
+        <VBox styleClass="list-panel" spacing="0">
+            <ListView fx:id="taskList" styleClass="task-list" VBox.vgrow="ALWAYS" />
+            <Label fx:id="statusLabel" styleClass="status-bar" text="Ready" />
+        </VBox>
+    </center>
+
+    <!-- ── Right: add task panel ── -->
+    <right>
+        <VBox styleClass="side-panel" spacing="12" prefWidth="260">
+
+            <Label styleClass="panel-heading" text="New Task" />
+
+            <Label styleClass="field-label" text="Title *" />
+            <TextField fx:id="titleField"
+                       styleClass="field-input"
+                       promptText="Task title…" />
+
+            <Label styleClass="field-label" text="Description" />
+            <TextArea fx:id="descField"
+                      styleClass="field-input"
+                      promptText="Optional description…"
+                      prefRowCount="4"
+                      wrapText="true" />
+
+            <Button fx:id="addBtn"
+                    styleClass="btn-primary"
+                    text="Add Task"
+                    maxWidth="Infinity"
+                    onAction="#handleAdd" />
+
+            <Separator />
+
+            <Label styleClass="panel-heading" text="Actions" />
+
+            <Button fx:id="toggleBtn"
+                    styleClass="btn-secondary"
+                    text="Mark Done"
+                    maxWidth="Infinity"
+                    onAction="#handleToggle" />
+
+            <Button fx:id="deleteBtn"
+                    styleClass="btn-danger"
+                    text="Delete Task"
+                    maxWidth="Infinity"
+                    onAction="#handleDelete" />
+
+        </VBox>
+    </right>
+
+</BorderPane>

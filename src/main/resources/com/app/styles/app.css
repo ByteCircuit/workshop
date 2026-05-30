@@ -1,0 +1,292 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;600;700&display=swap');
+
+
+.root {
+    -fx-font-family: 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #0f1117;
+}
+
+/* log in */
+
+.login-root {
+    -fx-background-color: #0f1117;
+}
+
+/* Left branding panel */
+.login-brand {
+    -fx-background-color: #151b27;
+    -fx-padding: 60 48;
+    -fx-min-width: 360;
+}
+
+.brand-title {
+    -fx-text-fill: #b0f27c;
+    -fx-font-size: 40px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 16 0;
+    -fx-font-family: 'Segoe UI Semibold', Arial, sans-serif;
+}
+
+.brand-sub {
+    -fx-text-fill: #8892a4;
+    -fx-font-size: 18px;
+    -fx-alignment: CENTER;
+    -fx-text-alignment: CENTER;
+}
+
+/* Right form panel */
+.login-form-panel {
+    -fx-background-color: #0f1117;
+    -fx-padding: 60 64;
+}
+
+.login-card {
+    -fx-max-width: 360;
+    -fx-pref-width: 360;
+    -fx-spacing: 0;
+}
+
+.form-heading {
+    -fx-text-fill: #e8eaf0;
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 4 0;
+}
+
+.form-sub {
+    -fx-text-fill: #556172;
+    -fx-font-size: 13px;
+    -fx-padding: 0 0 28 0;
+}
+
+
+
+.field-label {
+    -fx-text-fill: #8892a4;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+    -fx-padding: 10 0 4 0;
+    -fx-text-transform: uppercase;
+}
+
+.field-input {
+    -fx-background-color: #1a2035;
+    -fx-text-fill: #e8eaf0;
+    -fx-border-color: #2a3455;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 10 14;
+    -fx-font-size: 13px;
+    -fx-prompt-text-fill: #3a4560;
+}
+
+.field-input:focused {
+    -fx-border-color: #b0f27c;
+    -fx-background-color: #1e2840;
+}
+TextArea.field-input .content {
+    -fx-background-color: #1a2035;
+}
+
+TextArea.field-input:focused .content {
+    -fx-background-color: #1e2840;
+}
+
+TextArea.field-input {
+    -fx-control-inner-background: #1a2035;
+    -fx-text-fill: #e8eaf0;
+    -fx-prompt-text-fill: #3a4560;
+}
+/* ── Buttons ── */
+
+.btn-primary {
+    -fx-background-color: #b0f27c;
+    -fx-text-fill: #0f1117;
+    -fx-font-weight: bold;
+    -fx-font-size: 13px;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 11 20;
+    -fx-cursor: hand;
+    -fx-margin-top: 20;
+}
+
+.btn-primary:hover { -fx-background-color: #c8ff94; }
+.btn-primary:disabled { -fx-opacity: 0.5; }
+
+.btn-secondary {
+    -fx-background-color: #1e2840;
+    -fx-text-fill: #b0f27c;
+    -fx-border-color: #2e3f60;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 9 16;
+    -fx-cursor: hand;
+}
+.btn-secondary:hover { -fx-background-color: #2a3a56; }
+.btn-secondary:disabled { -fx-opacity: 0.35; }
+
+.btn-danger {
+    -fx-background-color: transparent;
+    -fx-text-fill: #f87171;
+    -fx-border-color: #3a2020;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 9 16;
+    -fx-cursor: hand;
+}
+.btn-danger:hover { -fx-background-color: #2a1515; }
+.btn-danger:disabled { -fx-opacity: 0.35; }
+
+.btn-logout {
+    -fx-background-color: transparent;
+    -fx-text-fill: #556172;
+    -fx-border-color: #2a3455;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-padding: 6 14;
+    -fx-cursor: hand;
+    -fx-font-size: 12px;
+}
+.btn-logout:hover { -fx-text-fill: #f87171; -fx-border-color: #3a2020; }
+
+/* Error */
+.error-label {
+    -fx-text-fill: #f87171;
+    -fx-font-size: 12px;
+    -fx-padding: 6 0 0 0;
+}
+
+/* ══════════════════════════════════════════
+   DASHBOARD SCENE
+══════════════════════════════════════════ */
+
+.dash-root {
+    -fx-background-color: #0f1117;
+}
+
+/* Top bar */
+.top-bar {
+    -fx-background-color: #12161f;
+    -fx-padding: 14 24;
+    -fx-border-color: transparent transparent #1e2840 transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.top-title {
+    -fx-text-fill: #b0f27c;
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+.count-badge {
+    -fx-background-color: #1e2840;
+    -fx-text-fill: #8892a4;
+    -fx-padding: 4 12;
+    -fx-background-radius: 20;
+    -fx-font-size: 11px;
+}
+
+/* Task list panel */
+.list-panel {
+    -fx-background-color: #0f1117;
+    -fx-padding: 0;
+}
+
+.task-list {
+    -fx-background-color: #0f1117;
+    -fx-border-color: transparent;
+}
+
+.task-list .list-cell {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.task-list .list-cell:selected {
+    -fx-background-color: #151b27;
+}
+
+.task-cell-box {
+    -fx-padding: 14 20;
+    -fx-border-color: transparent transparent #1a2035 transparent;
+    -fx-border-width: 0 0 1 0;
+}
+
+.task-title {
+    -fx-text-fill: #e8eaf0;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+}
+
+.task-desc {
+    -fx-text-fill: #4a5570;
+    -fx-font-size: 11px;
+}
+
+/* Done tasks dim out */
+.task-done .task-title {
+    -fx-text-fill: #4a5570;
+}
+
+.badge-done {
+    -fx-background-color: #1a3020;
+    -fx-text-fill: #b0f27c;
+    -fx-padding: 3 10;
+    -fx-background-radius: 12;
+    -fx-font-size: 11px;
+    -fx-font-weight: bold;
+}
+
+.badge-pending {
+    -fx-background-color: #1e2840;
+    -fx-text-fill: #6b7fa0;
+    -fx-padding: 3 10;
+    -fx-background-radius: 12;
+    -fx-font-size: 11px;
+}
+
+/* Status bar */
+.status-bar {
+    -fx-background-color: #0c1018;
+    -fx-text-fill: #3a4560;
+    -fx-padding: 7 20;
+    -fx-font-size: 11px;
+    -fx-border-color: #1a2035 transparent transparent transparent;
+    -fx-border-width: 1 0 0 0;
+}
+
+/* Side panel */
+.side-panel {
+    -fx-background-color: #12161f;
+    -fx-padding: 24 20;
+    -fx-border-color: transparent transparent transparent #1e2840;
+    -fx-border-width: 0 0 0 1;
+}
+
+.panel-heading {
+    -fx-text-fill: #e8eaf0;
+    -fx-font-size: 13px;
+    -fx-font-weight: bold;
+    -fx-padding: 0 0 2 0;
+}
+
+.separator {
+    -fx-background-color: #1e2840;
+}
+
+/* Scrollbar */
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: #2a3455;
+    -fx-background-radius: 4;
+}
+
+.scroll-bar .thumb:hover {
+    -fx-background-color: #3a4a70;
+}
